@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Телефон-колонка</string>
+    <string name="connect">Подключиться</string>
+    <string name="disconnect">Отключиться</string>
+</resources>
